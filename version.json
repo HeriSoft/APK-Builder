@@ -1,0 +1,11 @@
+{
+  "version": "1.1.1",
+  "date": "2026-12-10",
+  "notes": [
+    "Tự cập nhật: app tải sẵn bản mới (đã ký số) và cài khi mở lại hoặc khi bấm «Cài và mở lại»"
+  ],
+  "url": "https://github.com/HeriSoft/APK-Builder/releases/download/v1.1.1/APK-Builder-1.1.1.zip",
+  "sha256": "ec0c44f1adb48bd07753fd48d9dcc0f80e186eb9c9dc57f0bdec4774804d1e2d",
+  "size": 31252512,
+  "sig": "pOdxNUjqBAVem1Bw5mQUJhStzGgtiMR2h-fUDzvAL53YOwv3BJ7R6MpVbCRyPOY0JHg5Z38qx623852r_ErfAQ"
+}
